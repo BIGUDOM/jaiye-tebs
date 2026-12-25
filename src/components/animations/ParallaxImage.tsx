@@ -16,7 +16,6 @@ export default function ParallaxImage({
   alt, 
   className = '', 
   aspectRatio = 'aspect-[4/3]',
-  intensity = 0.15
 }: ParallaxImageProps) {
   const ref = useRef<HTMLDivElement>(null);
   const isReducedMotion = useReducedMotion();
