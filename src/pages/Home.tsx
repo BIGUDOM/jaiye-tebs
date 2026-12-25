@@ -14,12 +14,12 @@ export default function Home() {
   return (
     <>
       <HeroSection />
-      <PortfolioSection />        {/* commissioned + personal */}
+      <PortfolioSection />        
       <PhotographySection />
-      <ServicesSection />         {/* inserted bridge */}
-      <ProcessSection />          {/* inserted bridge */}
-      <SkillsSection />           {/* inserted bridge */}
-      <AboutSection />            {/* scroll text + video + why + resume */}
+      <AboutSection />  
+      <ServicesSection />         
+      <ProcessSection />         
+      <SkillsSection />                     
       <BlackWhiteFeature />
       <ContactSection />
     </>
